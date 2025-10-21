@@ -1,0 +1,65 @@
+.contenedor {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: white;
+}
+
+.semaforo {
+  width: 100px;
+  background-color: #333;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.luz {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #222;
+  opacity: 0.3;
+  transition: opacity 0.3s ease, background-color 0.3s ease;
+}
+
+.luz.activo {
+  opacity: 1;
+}
+
+.red {
+  background-color: red;
+}
+
+.yellow {
+  background-color: yellow;
+}
+
+.green {
+  background-color: limegreen;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
